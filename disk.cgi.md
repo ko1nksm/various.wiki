@@ -2,7 +2,7 @@
 
 **disk.cgi**
 
-```
+```bash
 #!/bin/bash
 
 echo Content-Type: text/plain
