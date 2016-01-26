@@ -1,8 +1,13 @@
-**dfreeサンプル**
+# dfreeサンプル
 
 /disks/～ にマウントした複数のディスクの空き容量を返す。
 
-dfree command = /usr/local/bin/dfree
+***smb.conf***
+
+```
+dfree command = /usr/local/bin/dfree.sh
+
+***dfree.sh***
 
 ```shell
 #!/bin/sh
