@@ -4,7 +4,7 @@
 
 ### Samba
 
-* [dfree](dfree)
+* [dfreeサンプル](dfree)
 
 ### 他
 
