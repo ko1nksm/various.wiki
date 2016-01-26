@@ -8,6 +8,6 @@
 
 ### 他
 
-* [disk.cgi](ディスク使用量をjsonpで返す)
+* [ディスク使用量をjsonpで返す](disk.cgi)
 
 ## Windows関係
