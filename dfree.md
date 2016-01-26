@@ -6,6 +6,7 @@
 
 ```
 dfree command = /usr/local/bin/dfree.sh
+```
 
 ***dfree.sh***
 
